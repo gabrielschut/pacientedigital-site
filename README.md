@@ -1,19 +1,15 @@
-# Paciente Digital — política de privacidade
+# Paciente Digital
 
-Página pública da política de privacidade do aplicativo Android **Paciente Digital**
-(`br.com.pacientedigital`), exigida pela Google Play.
+Aplicativo Android para enfermeiros e cuidadores registrarem o acompanhamento de quem cuidam.
 
-- Endereço: https://gabrielschut.github.io/pacientedigital-site/privacidade/
-- Contato: pacientedigital.contato@gmail.com
+### [Ler a política de privacidade →](https://gabrielschut.github.io/pacientedigital-site/privacidade/)
 
-Este repositório só hospeda a página. O texto original fica no projeto do aplicativo (privado),
-em `docs/privacidade/index.html`, onde um teste garante que ele diz o mesmo que a tela
-"Privacidade" dentro do app.
+Dúvidas sobre privacidade: [pacientedigital.contato@gmail.com](mailto:pacientedigital.contato@gmail.com)
 
-**Não edite a página aqui.** Mude no projeto do aplicativo e copie de lá com:
+---
 
-```
-dart run scripts/publicar_politica.dart --copiar
-```
+<sub>Este repositório só publica a página. O original fica no projeto do aplicativo, em
+`docs/privacidade/index.html`: o que for mudado direto aqui é substituído na próxima cópia
+(`dart run scripts/publicar_politica.dart --copiar`).</sub>
 
-© 2026 Paciente Digital. Todos os direitos reservados.
+<sub>© 2026 Paciente Digital. Todos os direitos reservados.</sub>
